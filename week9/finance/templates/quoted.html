@@ -1,0 +1,22 @@
+{% extends "layout.html" %}
+
+{% block title %}
+Quoted
+{% endblock %}
+
+{% block main %}
+
+    <p>
+        A share of {{ stock.name }} ({{ stock.symbol}}) costs {{ stock.price |usd }}
+    </p>
+
+    <form action="/quote" method="post">
+        <div class="mb-3">
+            <input autocomplete="off" autofocus class="form-control" name="symbol" placeholder="Lookup another stock" type="text">
+        </div>
+        <div class="mb-3">
+            <button class="btn btn-primary" type="submit">Submit</button>
+        </div>
+    </form>
+
+{% endblock %}

@@ -1,0 +1,46 @@
+DATA STRUCTURES
+
+abstract data types
+queues
+    1. enqueue - put someone in the operation
+    2. dequeue - put somene out of the operation
+
+queues are also known as FIFO - five in five out data type
+
+stacks are known as LIFO - last in first out
+
+push - push something on top of the stack
+pop -
+
+
+Arrays
+problem now is allocation of size and reallocation when the disk grows.
+hence we need a way to connect these into seemlessly noting that these
+arrays values might not be stored back to back in the memory
+
+struct
+.
+*
+->
+
+LINKED LIST
+it is a list where you are using pointer to link different location in a memory
+
+typedef stuct node
+{
+    int number;
+    struct node *next;
+} node;
+
+first principle was very complex
+linked list
+
+TREES
+Binary search trees
+
+DICTIONARY
+
+hashing
+busketization
+
+TRIES ---- provides a constant time 

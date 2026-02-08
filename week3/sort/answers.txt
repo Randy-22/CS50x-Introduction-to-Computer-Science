@@ -1,0 +1,11 @@
+sort1 uses: Bubble sort
+
+How do you know?: On the reversed50000, sort1 took 6.312s; sorted50000 took 2.127s.
+
+sort2 uses: Merge Sort
+
+How do you know?: on the reversed50000, sort2 took 2.056s;On the sorted list; sorted50000 took 2.976s.
+
+sort3 uses: Selection sort
+
+How do you know?: On the reversed list, sort3 took 3.895s; on the sorted list, it took 3.572s.

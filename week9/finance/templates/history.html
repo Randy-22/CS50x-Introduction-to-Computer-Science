@@ -1,0 +1,43 @@
+{% extends "layout.html" %}
+
+{% block title %}
+Index
+{% endblock %}
+
+{% block main %}
+
+    <div class="container mt-4">
+        <h3 class="mb-3">Transaction History</h3>
+        <div class="table-responsive">
+            <table action class="table table-striped table-hover table-bordered align-middle">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">Transaction ID</th>
+                        <th scope="col">User_id</th>
+                        <th scope="col">Stock Symbol</th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Shares</th>
+                        <th scope="col">Price</th>
+                        <th scope="col">Action</th>
+                        <th scope="col">Date - time</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for row in info %}
+                    <tr>
+                        <td>{{ row.id }}</td>
+                        <td>{{ row.user_id }}</td>
+                        <td>{{ row.stock_symbol }}</td>
+                        <td>{{ row.stock_name}}</td>
+                        <td>{{ row.shares}}</td>
+                        <td>{{ usd(row.price) }}</td>
+                        <td><span class="badge bg-success">{{ row.action }}</span></td>
+                        <td>{{ row.transacted }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+{% endblock %}

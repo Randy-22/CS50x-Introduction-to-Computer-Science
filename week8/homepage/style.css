@@ -1,0 +1,71 @@
+.gradient-background {
+    background: linear-gradient(300deg, #023047, #0096c7, #caf0f8);
+    background-size: 180% 180%;
+    animation: gradient-animation 18s ease infinite;
+}
+
+hr {
+    margin: 0.3rem 0;
+}
+
+.container {
+    margin-top: 2rem;
+}
+
+.intro {
+    padding: 8em;
+    text-align: center;
+}
+
+.intro h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.me {
+    padding: 3em;
+    text-align: center;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.social_media a {
+    transition: all 0.3s ease;
+}
+
+.social_media a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card h4 {
+    font-weight: 600;
+    color: #0d6efd;
+}
+
+.card a {
+    text-decoration: none;
+    color: #0d6efd;
+    font-weight: 500;
+}
+
+.card a:hover {
+    text-decoration: underline;
+    color: #084298;
+}
+
+#greeting {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #0d6efd;
+}
+
+#typing-text {
+    font-size: 1.2rem;
+    font-style: italic;
+    color: #333;
+    border-right: 2px solid #333;
+    padding-right: 5px;
+    white-space: nowrap;
+    overflow: hidden;
+}

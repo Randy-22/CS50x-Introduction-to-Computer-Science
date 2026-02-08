@@ -1,0 +1,50 @@
+{% extends "layout.html" %}
+
+{% block title %}
+Index
+{% endblock %}
+
+{% block main %}
+    <div class="d-flex ms-auto">
+        <button class="btn btn-outline-success" type="button">
+            Balance: {{ amount }}
+        </button>
+
+        <button class="btn btn-outline-primary mx-5" type="button">
+            Total Value of stocks: {{ total_value }}
+        </button>
+
+        <button class="btn btn-outline-dark" type="button">
+            <a class="nav-link" href="/add">Add Amount</a>
+        </button>
+    </div>
+
+    <div class="container mt-4">
+        <h3 class="mb-3">Shares Owned</h3>
+        <div class="table-responsive">
+            <table action class="table table-striped table-hover table-bordered align-middle">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">Stock Symbol</th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Shares</th>
+                        <th scope="col">Price</th>
+                        <th scope="col">Total Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for row in info %}
+                        <tr>
+                            <td>{{ row.stock_symbol }}</td>
+                            <td>{{ row.stock_name}}</td>
+                            <td>{{ row.number_shares}}</td>
+                            <td>{{ usd(row.price) }}</td>
+                            <td>{{ usd(row.total_value) }}</td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+{% endblock %}

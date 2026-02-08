@@ -1,0 +1,12 @@
+1. how would you characterize their audio aura
+    The average energy of music is 0.659
+
+    the average valence of music is 0.484
+
+    and the average danceability is 0.716
+
+    I would conclude that the users audio auramight be described as Energetic and rhythmic, with a balanced emotional tone
+
+2. Hypothesize about why the way you’ve calculated this aura might not be very representative of the listener. What better ways of calculating this aura would you propose?
+
+    Songs that has been played the most by the user and also to group songs into moods clusters instead of averages

@@ -1,0 +1,27 @@
+{% extends "layout.html" %}
+
+{% block title %}
+Sell
+{% endblock %}
+
+{% block main %}
+    <form action="/sell" method="post">
+        <div class="form-group">
+            <select class="form-control" name="symbol" required>
+                <option disabled="" selected="" value="">Symbol</option>
+
+                {% for stock in stocks %}
+                <option value="{{ stock.stock_symbol }}">{{ stock.stock_symbol }}</option>
+                {% endfor %}
+
+            </select>
+        </div>
+
+        <div class="mb-3 my-3">
+            <input autocomplete="off" class="form-control" name="shares" placeholder="Number of Shares" type="number">
+        </div>
+        <div class="mb-3">
+            <button class="btn btn-primary" type="submit">Sell</button>
+        </div>
+    </form>
+{% endblock %}
